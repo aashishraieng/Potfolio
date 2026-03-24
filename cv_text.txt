@@ -1,0 +1,109 @@
+ASHISH RAI
+
+LinkedIn: https://www.linkedin.com/in/ashishrai88/				                    Email: ashishrai6387@gmail.com
+
+		GitHub:     https://github.com/aashishraieng                                                                              Mobile:   +918810994290
+
+		
+
+Skills
+
+		Languages:	 C++, Python
+
+		Frameworks:	  HTML and CSS, Bootstrap, NodeJS, React, NumPy, Panda, Matplotlib,
+
+		Tools/Platforms:  MySQL, MongoDB, Firebase, ChatGPT, CluadAi, NotebookLM 
+
+		Soft Skills:	 Problem-Solving, Team Player, Project Management, Adaptability
+
+
+
+Internship
+
+Mentor Me Foundation								         September 2024 – November 2024
+
+Intern - Operations and Student Impact
+
+Led data cleaning, validation, and analysis for large student-impact datasets using Google Sheets.
+
+Improved data accuracy and operational workflows through systematic validation and reporting.
+
+Worked closely with the Program Implementation team to support decision-making and enhance project execution.| Certificate
+
+
+
+Projects
+
+AiEXAM: The AI-Powered Examination Platform					          September 2025 – October 2025
+
+AiEXAM is a comprehensive, full-stack web application designed to modernize the academic examination process. It provides a seamless and intuitive platform for both students and teachers, incorporating features for exam creation, scheduling, AI-powered evaluation, and real-time feedback. | GitHub | Live
+
+Tech: React, tailwind CSS, JavaScript, MongoDB, API, Gemini Api
+
+
+
+Metaverse Club Website							           September 2024 – November 2024
+
+
+
+The Metaverse Club website serves as the primary online presence for the club, offering information about events, membership, and contact details. A key feature is the online event registration system with integrated payment processing via Razor pay. The site also includes a comprehensive admin portal for managing events (including setting an active event for registration, CRUD operations), viewing registrations (successful and failed), user-submitted contact forms, join club requests, and a list of admin users.| GitHub | Live
+
+Tech: React, tailwind CSS, JavaScript ,, Firebase, Rozerpay
+
+
+
+
+
+Training
+
+W3Grade Full Stack Development with Gen AI						             June  2025 – July 2025
+
+For successfully completing the FLAMES ‘25 Summer Training Program  an intensive course on Full Stack (MERN) with Gen AI with Industrial.
+
+
+
+
+Certificates
+
+Automation Anywhere | Link
+
+I have finished the Automation Anywhere Certified “Essentials Automation Professional” Course.
+
+Hosting Hackathon Appreciation | Link
+
+On 26th September, our team at Metaverse successfully organized an electrifying 24-hour hackathon at Lovely Professional University (LPU) — bringing together some of the most passionate developers, innovators, and changemakers under one roof!
+
+TAP Utsav VoLunteer Certificate | Link
+
+ I recently had the privilege to be part of this incredible initiative by The Apprentice Project (TAP) in collaboration with      Microsoft India, focused on transforming education in government schools across Punjab.
+
+W3Grade Traning Certificate | Link
+
+I have successfully completed the FLAMES '25 Summer Training Program! This intensive course, running from June 10th to 5 August , 2025, has been a fantastic journey into the world of Full Stack (MERN) Development, integrated with the power of Generative AI.
+
+
+Experience
+
+Founder & CEO, Metaverse Club – Lovely Professional University 			            August 2025-Present
+
+As Founder & CEO of the Metaverse Club at LPU, I led a core team to build and manage one of the campus’ most active student organizations, driving participation from 500+ students. I planned and executed large-scale events including hackathons, industry trips, and sports tournaments, coordinating cross-functional teams for logistics, marketing, and operations. My leadership focused on data-driven planning, resource allocation, and measurable outcomes, consistently improving event turnout and engagement across each initiative.
+
+
+
+ Education
+
+
+
+Lovely Professional University									            Punjab, India
+
+Bachelor of Technology - Computer Science and Engineering            			   August 2023 -Present
+
+CGPA: 7.5
+
+Children’s Academy 									          Varanasi, Uttar Pradesh
+
+Intermediate Percentage: 92                                                                                    April 2021 - March 2022
+
+Children’s Academy									        Varanasi, Uttar Pradesh
+
+Matriculation; Percentage: 80 						                 April 2019 - March 2020
